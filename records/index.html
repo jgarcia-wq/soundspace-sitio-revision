@@ -94,6 +94,103 @@
         font-style: italic;
       }
     </style>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "EducationalOrganization",
+            "@id": "https://www.soundspaceacademy.com/#academy",
+            "name": "Soundspace Academy",
+            "url": "https://www.soundspaceacademy.com",
+            "logo": "https://www.soundspaceacademy.com/assets/logo-white.webp?v=20261005",
+            "telephone": "+52 55 8261 6779",
+            "email": "contacto@soundspaceacademy.com",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Vicente Suárez 38, Condesa",
+              "addressLocality": "Ciudad de México",
+              "addressCountry": "MX"
+            },
+            "sameAs": [
+              "https://www.instagram.com/soundspaceacademy/",
+              "https://www.facebook.com/soundspaceacademy/",
+              "https://www.tiktok.com/@soundspaceacademy"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.soundspaceacademy.com/#website",
+            "name": "Soundspace Academy",
+            "url": "https://www.soundspaceacademy.com",
+            "inLanguage": "es-MX"
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://www.soundspaceacademy.com/records#webpage",
+            "url": "https://www.soundspaceacademy.com/records",
+            "name": "Soundspace Academy Records | Sello de la academia",
+            "description": "El sello discográfico de Soundspace Academy. Escucha lo que producen nuestros alumnos y conoce cómo se publica el proyecto final de Producción Musical.",
+            "inLanguage": "es-MX",
+            "isPartOf": {
+              "@id": "https://www.soundspaceacademy.com/#website"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Tengo que publicar con el sello si estudio Producción Musical?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Es una opción que se te ofrece al cerrar el programa. Si prefieres lanzar tu música por tu cuenta, el programa también trabaja las estrategias de publicación para que lo hagas con criterio."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cualquier proyecto se publica?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "La publicación está sujeta a revisión y a las condiciones del sello. El equipo escucha tu proyecto y te devuelve una valoración concreta antes de tomar una decisión."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Me quedo con los derechos de mi música?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sí. El contrato es de uso, no de cesión: dura tres años y tú conservas la autoría. Las regalías se reparten 70% para el artista. Si prefieres lanzar por tu cuenta o con otro sello, puedes hacerlo: publicar aquí no es obligatorio ni exclusivo."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inicio",
+                "item": "https://www.soundspaceacademy.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Producción Musical",
+                "item": "https://www.soundspaceacademy.com/produccion-musical"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Records",
+                "item": "https://www.soundspaceacademy.com/records"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body
     data-template="route"
@@ -225,7 +322,8 @@
           <h2>Dale play.</h2>
           <p>
             Esto no es una promesa de lo que podrías lograr. Son 66 canciones de
-            55 artistas que ya salieron por el sello y hoy están en plataformas.
+            55 artistas, todos alumnos de la academia, que ya salieron por el
+            sello y hoy están en plataformas.
           </p>
         </div>
 
@@ -682,10 +780,14 @@
               ¿Me quedo con los derechos de mi música?
               <span aria-hidden="true">+</span>
             </summary>
-            <!-- placeholder: respuesta pendiente -->
-            <p class="ph-note">
-              Pendiente de definir: condiciones de derechos y regalías del
-              sello.
+            <p>
+              Sí. El contrato es de uso, no de cesión: dura tres años y tú
+              conservas la autoría. Las regalías se reparten 70% para el
+              artista.
+            </p>
+            <p>
+              Si prefieres lanzar por tu cuenta o con otro sello, puedes
+              hacerlo: publicar aquí no es obligatorio ni exclusivo.
             </p>
           </details>
           <details>

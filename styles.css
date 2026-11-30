@@ -2817,3 +2817,40 @@ form .button {
     margin: -6px 0 16px;
   }
 }
+
+/* Alumnos tocando: fechas reales entregadas por el cliente (18-nov-2026).
+   Clases propias para que no las aplaste .feature-row p { font-size: 12px }. */
+.gigs {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+}
+.gigs li {
+  display: grid;
+  gap: 3px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+}
+.gigs .gig-name {
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+}
+.gigs .gig-venue {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.35;
+}
+.gigs .gig-date {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #ff7c88;
+}
+.gigs-note {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 12px;
+}
