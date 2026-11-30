@@ -311,7 +311,6 @@ p {
   height: 100%;
   object-fit: cover;
   object-position: 56% 55%;
-  opacity: 0.82;
 }
 /* Alternancia DJ ⇄ producción musical en el hero */
 .hero-photo .hero-alt {
@@ -326,7 +325,7 @@ p {
   }
   50%,
   92% {
-    opacity: 0.82;
+    opacity: 1;
   }
   100% {
     opacity: 0;
@@ -337,6 +336,7 @@ p {
   position: absolute;
   inset: 0;
   background:
+    linear-gradient(rgba(17, 17, 18, 0.18), rgba(17, 17, 18, 0.18)),
     linear-gradient(90deg, #111112 0%, #111112ad 27%, #11111208 65%),
     linear-gradient(0deg, #111112ba, transparent 45%);
 }
@@ -1371,10 +1371,10 @@ form .button {
   }
   .hero-photo img {
     object-position: 65% 50%;
-    opacity: 0.8;
   }
   .hero-photo:after {
     background:
+      linear-gradient(rgba(17, 17, 18, 0.2), rgba(17, 17, 18, 0.2)),
       linear-gradient(180deg, #111112 0%, #11111233 55%, #11111255),
       linear-gradient(90deg, #111112b0, transparent);
   }
