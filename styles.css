@@ -2944,3 +2944,50 @@ form .button {
     gap: 18px;
   }
 }
+
+/* Especializaciones que son un solo módulo: una tarjeta, no una rejilla. */
+.module-grid-uno {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 780px;
+}
+
+/* "Cómo se arma el programa" en la home: dos ejemplos, sin el diagrama de
+   niveles que el cliente pidió dejar fuera de la página. */
+.includes-grid-dos {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.paso-secuencia {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 4px 0 14px;
+}
+.paso-secuencia b {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--paper);
+}
+.paso-secuencia i {
+  font-style: normal;
+  font-size: 16px;
+  color: #b6a0d2;
+}
+.modular-cierre {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #bfb5c0;
+  max-width: 760px;
+  margin-top: 26px;
+  padding-left: 18px;
+  border-left: 2px solid #6f578c;
+}
+.modular-cierre a {
+  color: var(--paper);
+}
+
+@media (max-width: 860px) {
+  .includes-grid-dos {
+    grid-template-columns: 1fr;
+  }
+}
