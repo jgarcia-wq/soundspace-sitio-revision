@@ -439,9 +439,9 @@ p {
 }
 .trust-strip > .wrap {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   padding-block: 25px;
-  gap: 25px;
+  gap: 22px;
 }
 .trust-strip span {
   font-size: 11px;
@@ -449,7 +449,7 @@ p {
   flex-direction: column;
   gap: 3px;
   color: var(--muted);
-  padding-left: 28px;
+  padding-left: 22px;
   border-left: 1px solid #464244;
 }
 .trust-strip span:first-child {
@@ -461,6 +461,16 @@ p {
   letter-spacing: 0.01em;
   color: #ede9e8;
   font-weight: 550;
+}
+@media (max-width: 1080px) and (min-width: 701px) {
+  .trust-strip > .wrap {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 24px;
+  }
+  .trust-strip span:nth-child(3) {
+    padding-left: 0;
+    border-left: 0;
+  }
 }
 .section-head {
   display: flex;
